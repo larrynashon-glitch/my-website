@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>andrew's website</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <nav>
+        <ul>
+            <li><a href="#" id="home">Home</a></li>
+            <li><a href="#" id="loginBtn">Login</a></li>
+            <li><a href="#" id="registerBtn">Register</a></li>
+            <li><a href="#" id="logoutBtn" style="display: none;">Logout</a></li>
+        </ul>
+    </nav>
+
+    <div class="hero-section">
+        <div class="profile-container">
+            <div class="profile-image">
+                <!-- Use the bundled stylized SVG portrait as the profile image. If you later add
+                     a photographic profile image named images/profile.jpg, we can switch to it.
+                     The current image is images/profile.svg; keep the old file as a fallback. -->
+                <img src="images/profile.svg" alt="Service Provider" id="profile-photo" onerror="this.onerror=null;this.src='images/sir-simo-w-2kJpZdgY0-unsplash (1).jpg';">
+            </div>
+            <div class="profile-text">
+                <h1>Hi, I'm Andrew</h1>
+                <p class="tagline">Expert in phone repairs,android development, and web design.</p>
+        </div>
+    </div>
+
+    <div class="container">
+        <div id="services" class="services-grid">
+            <!-- Services will be dynamically loaded here -->
+        </div>
+    </div>
+
+    <!-- Login Form Modal -->
+    <div id="loginModal" class="auth-container">
+        <div class="auth-form">
+            <h2>Login</h2>
+            <form id="loginForm">
+                <div class="form-group">
+                    <label for="loginEmail">Email</label>
+                    <input type="email" id="loginEmail" required>
+                </div>
+                <div class="form-group">
+                    <label for="loginPassword">Password</label>
+                    <input type="password" id="loginPassword" required>
+                </div>
+                <button type="submit">Login</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Register Form Modal -->
+    <div id="registerModal" class="auth-container">
+        <div class="auth-form">
+            <h2>Register</h2>
+            <form id="registerForm">
+                <div class="form-group">
+                    <label for="registerName">Full Name</label>
+                    <input type="text" id="registerName" required>
+                </div>
+                <div class="form-group">
+                    <label for="registerEmail">Email</label>
+                    <input type="email" id="registerEmail" required>
+                </div>
+                <div class="form-group">
+                    <label for="registerPassword">Password</label>
+                    <input type="password" id="registerPassword" required>
+                </div>
+                <button type="submit">Register</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Service Registration Modal -->
+    <div id="serviceModal" class="auth-container">
+        <div class="auth-form">
+            <h2>Register for Service</h2>
+            <form id="serviceRegistrationForm">
+                <div class="form-group">
+                    <label for="serviceName">Service</label>
+                    <input type="text" id="serviceName" readonly>
+                </div>
+                <div class="form-group">
+                    <label for="serviceDate">Preferred Date</label>
+                    <input type="date" id="serviceDate" required>
+                </div>
+                <div class="form-group">
+                    <label for="serviceNotes">Additional Notes</label>
+                    <textarea id="serviceNotes" rows="4"></textarea>
+                </div>
+                <button type="submit">Submit Registration</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
